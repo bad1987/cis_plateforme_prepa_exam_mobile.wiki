@@ -22,7 +22,7 @@ Notre projet est composé de deux parties principales :
 
 1. **Backend** :
    - Développé avec Node.js et Express
-   - Base de données MySQL pour stocker les données
+   - Base de données SQLite pour stocker les données
    - API RESTful pour communiquer avec le frontend
    - Système d'authentification sécurisé avec JWT
 
@@ -102,7 +102,7 @@ Notre projet est composé de deux parties principales :
 ### Backend
 
 - **Node.js et Express** : Pour créer une API RESTful performante
-- **Sequelize ORM** : Pour interagir avec la base de données MySQL
+- **Sequelize ORM** : Pour interagir avec la base de données SQLite
 - **JWT (JSON Web Tokens)** : Pour l'authentification sécurisée
 - **Middleware personnalisé** : Pour la gestion des autorisations
 - **Architecture MVC** : Pour une organisation claire du code
